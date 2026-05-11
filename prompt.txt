@@ -1,0 +1,207 @@
+I am new to coding and do not understand what vibe coding is. Help me understand what vibe coding is and give me an example using VS Code. Build me a menu bar complete with codes in HTML and display the codes in VSCode. Build me a landing page for a restaurant with pastry, culinary and drinks menus. show the codes. generate the best competitive prices.
+Use the codes appended to generate the landing page. [2/21/2026 4:02 PM] Samuel Nnamonu: <!DOCTYPE html>
+<html>
+<head>
+    <title>Golden Crust Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+        }
+
+        header {
+            background: url('https://images.unsplash.com/photo-1499028344343-cd173ffc68a9') center/cover;
+            height: 80vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 50px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 20px;
+        }
+
+        .btn {
+            background-color: #c59d5f;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .menu-item {
+            background: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .price {
+            color: #c59d5f;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            .menu-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Golden Crust</h1>
+    <p>Pastry • Culinary • Signature Drinks</p>
+    <a href="#menu" class="btn">View Our Menu</a>
+</header>
+
+<section>
+    <h2>About Us</h2>
+    <p>Welcome to Golden Crust — where artisan pastry meets modern culinary excellence and handcrafted drinks. Fresh ingredients. Bold flavors. Warm atmosphere.</p>
+</section>
+
+<section id="menu">
+    <h2>🥐 Pastry Menu</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <h3>Croissant</h3>
+            <p>Buttery, flaky French pastry.</p>
+            <div class="price">$3.50</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Chocolate Cake</h3>
+            <p>Rich dark chocolate layered cake.</p>
+            <div class="price">$6.00</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Cheesecake</h3>
+            <p>Classic New York style.</p>
+            <div class="price">$6.50</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Macarons (3 pcs)</h3>
+            <p>Colorful almond delights.</p>
+            <div class="price">$5.50</div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>🍽 Culinary Menu</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <h3>Grilled Chicken</h3>
+            <p>Served with seasonal vegetables.</p>
+            <div class="price">$14.99</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Pasta Alfredo</h3>
+            <p>Creamy parmesan sauce.</p>
+            <div class="price">$13.99</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Gourmet Burger</h3>
+            <p>Angus beef with house sauce.</p>
+            <div class="price">$12.99</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Salmon Plate</h3>
+            <p>Pan-seared Atlantic salmon.</p>
+            <div class="price">$17.99</div>
+        </div>
+    </div>
+</section>
+[2/21/2026 4:02 PM] Samuel Nnamonu: <section>
+    <h2>🍹 Drinks Menu</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <h3>Espresso</h3>
+            <p>Rich and bold.</p>
+            <div class="price">$3.00</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Cappuccino</h3>
+            <p>Espresso with steamed milk.</p>
+            <div class="price">$4.50</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Fresh Juice</h3>
+            <p>Orange, Apple, or Mixed.</p>
+            <div class="price">$5.00</div>
+        </div>
+
+        <div class="menu-item">
+            <h3>Signature Mocktail</h3>
+            <p>House special blend.</p>
+            <div class="price">$6.50</div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Golden Crust Restaurant | All Rights Reserved
+</footer>
+
+</body>
+</html>
+
+Thank you chatgpt. Adjust the aspect ratio of the navigation bar appropriately to all menu buttons ample visibility. The hero section should be clearly differentiated in colour from the menu bar. design the sections with such colours as would improve the UI/UX values, make this landing page responsive and viewable across mobile devices including android phones.
+
+Please use canva and any other design tool to enhance the UI/UX layout. The colour of the hero section should be remarkably contrast with that of the navigation bar. Shift the navigation buttons towards the left until the contact button is positioned where the menu button currently occupies.
+
+Thank you ChatGpt. However I noticed that you removed the image of the burger. Can it be restored and placed strategically in the hero section without jeopardizing the well positioned hero content?
+
+Much better! Now please let the footer show relevant contact address including email, and other social handles.
